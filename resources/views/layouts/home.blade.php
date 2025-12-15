@@ -1,7 +1,7 @@
 @extends('layouts.app')
 @section('content')
 <!-- Google Fonts: Outfit -->
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+
 <main class="main">
 
     <section id="hero" class="hero section dark-background">
@@ -59,7 +59,7 @@
                                 <h2 class="animate-title">Seamless <span class="highlight-text">Digital</span> Experiences</h2>
                                 <p class="animate-text">Responsive web applications and native mobile apps designed to engage users and drive business growth across all devices.</p>
                                 <div class="d-flex justify-content-center justify-content-md-start animate-btn">
-                                    <a href="features" class="btn-get-started me-3">Our Services</a>
+                                    <a href="Services" class="btn-get-started me-3">Our Services</a>
                                 </div>
                             </div>
                         </div>
@@ -433,7 +433,7 @@
             
             <div class="testimonial-header">
               <h3>Mubashir Muhammad</h3>
-              <h4>Senior Developer With 8 Years Experience</h4>
+              <h4>Senior Developer With 8 Years of Experience</h4>
             </div>
             
             <div class="testimonial-body">
@@ -478,8 +478,8 @@
           <div class="testimonial-card shadow-effect">
             
             <div class="testimonial-header">
-              <h3>Noshad</h3>
-              <h4>Digital Marketer with 10 Years Experience </h4>
+              <h3>Noshad Hussain</h3>
+              <h4>Digital Marketer with 10 Years of Experience </h4>
             </div>
             
             <div class="testimonial-body">
