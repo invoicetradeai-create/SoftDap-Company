@@ -1,6 +1,7 @@
 @extends('layouts.app')
 @section('content')
 <!-- Google Fonts: Outfit -->
+ <link rel="stylesheet" href="{{ asset('assets/css/blog-dark.css') }}">
 
 <main class="main">
 
@@ -40,7 +41,7 @@
                         <div class="row">
                             <div class="col-lg-8" data-aos="fade-up" data-aos-delay="100">
                                 <h2 class="animate-title">Building the <span class="highlight-text">Future</span> with Code</h2>
-                                <p class="animate-text">Custom software solutions engineered for scalability, security, and high performance. We turn your vision into a digital reality.</p>
+                                <p class="animate-text"> We build secure, scalable business systems using laravel and modern APIs. Custom software solutions engineered for scalability, security, and high performance. We turn your vision into a digital reality.</p>
                                 <div class="d-flex justify-content-center justify-content-md-start animate-btn">
                                     <a href="about" class="btn-get-started me-3">Discover More</a>
                                     <a href="contact" class="btn-outline-light btn-get-started">Start a Project</a>
@@ -56,7 +57,12 @@
                     <div class="container h-100 d-flex flex-column justify-content-center text-center text-md-start">
                         <div class="row">
                             <div class="col-lg-8">
-                                <h2 class="animate-title">Seamless <span class="highlight-text">Digital</span> Experiences</h2>
+                                <h2 class="animate-title">Seamless <span class="highlight-text" style="color: linear-gradient(90deg, hsla(236, 100%, 8%, 1) 0%, hsla(211, 100%, 28%, 1) 100%);": linear-gradient(90deg,
+  #02A0CF,
+  #6EE7FF,
+  #C5FCFF
+);
+">Digital</span> Experiences</h2>
                                 <p class="animate-text">Responsive web applications and native mobile apps designed to engage users and drive business growth across all devices.</p>
                                 <div class="d-flex justify-content-center justify-content-md-start animate-btn">
                                     <a href="Services" class="btn-get-started me-3">Our Services</a>
@@ -155,7 +161,7 @@
                     </div>
                     <h3 class="title">Robust Backend Engineering (Laravel)</h3>
                     <p>Building secure, high-speed APIs and robust server-side logic for complex applications and SaaS platforms.</p>
-                    <a href="#" class="btn-tech mt-auto">View Backend Capabilities <i class="bi bi-arrow-right"></i></a>
+                    <a href="{{ route('services.backend') }}" class="btn-tech mt-auto">View Backend Capabilities <i class="bi bi-arrow-right"></i></a>
                 </div>
             </div><div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
                 <div class="tech-card-item">
@@ -164,7 +170,7 @@
                     </div>
                     <h3 class="title">Modern Frontend Architecture</h3>
                     <p>Creating highly interactive and responsive user interfaces with expertise in leading JavaScript frameworks (React, Vue).</p>
-                    <a href="#" class="btn-tech mt-auto">Explore UI Frameworks <i class="bi bi-arrow-right"></i></a>
+                    <a href="{{ route('services.frontend') }}" class="btn-tech mt-auto">Explore UI Frameworks <i class="bi bi-arrow-right"></i></a>
                 </div>
             </div><div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
                 <div class="tech-card-item">
@@ -173,7 +179,7 @@
                     </div>
                     <h3 class="title">Native & Cross-Platform Mobility</h3>
                     <p>Expert development for iOS and Android, delivering seamless performance and optimal user experience across all devices.</p>
-                    <a href="#" class="btn-tech mt-auto">See Mobile Apps <i class="bi bi-arrow-right"></i></a>
+                    <a href="{{ route('services.mobile') }}" class="btn-tech mt-auto">See Mobile Apps <i class="bi bi-arrow-right"></i></a>
                 </div>
             </div><div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
                 <div class="tech-card-item">
@@ -182,7 +188,7 @@
                     </div>
                     <h3 class="title">Cloud Infrastructure & DevOps</h3>
                     <p>Automating deployment (CI/CD) and managing scalable, cost-effective cloud solutions on AWS, Azure, and Google Cloud.</p>
-                    <a href="#" class="btn-tech mt-auto">DevOps Solutions <i class="bi bi-arrow-right"></i></a>
+                    <a href="{{ route('services.devops') }}" class="btn-tech mt-auto">DevOps Solutions <i class="bi bi-arrow-right"></i></a>
                 </div>
             </div><div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="500">
                 <div class="tech-card-item">
@@ -191,7 +197,7 @@
                     </div>
                     <h3 class="title">Database Architecture & Optimization</h3>
                     <p>Designing and optimizing relational and NoSQL databases (MySQL, MongoDB) for speed, integrity, and large-scale data handling.</p>
-                    <a href="#" class="btn-tech mt-auto">Data Engineering <i class="bi bi-arrow-right"></i></a>
+                    <a href="{{ route('services.database') }}" class="btn-tech mt-auto">Data Engineering <i class="bi bi-arrow-right"></i></a>
                 </div>
             </div><div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="600">
                 <div class="tech-card-item">
@@ -200,7 +206,7 @@
                     </div>
                     <h3 class="title">Quality Assurance & Security Audits</h3>
                     <p>Implementing rigorous testing methodologies (Unit, Integration, Security) to ensure a flawless, bug-free, and secure product launch.</p>
-                    <a href="#" class="btn-tech mt-auto">QA Processes <i class="bi bi-arrow-right"></i></a>
+                    <a href="{{ route('services.qa') }}" class="btn-tech mt-auto">QA Processes <i class="bi bi-arrow-right"></i></a>
                 </div>
             </div></div>
     </div>
@@ -433,7 +439,7 @@
             
             <div class="testimonial-header">
               <h3>Mubashir Muhammad</h3>
-              <h4>Senior Developer With 8 Years of Experience</h4>
+              <h4>Senior Full-Stack Developer</h4>
             </div>
             
             <div class="testimonial-body">
@@ -478,8 +484,8 @@
           <div class="testimonial-card shadow-effect">
             
             <div class="testimonial-header">
-              <h3>Noshad Hussain</h3>
-              <h4>Digital Marketer with 10 Years of Experience </h4>
+              <h3>Naushad Hussain</h3>
+              <h4>Senior Digital Marketer</h4>
             </div>
             
             <div class="testimonial-body">
@@ -507,7 +513,7 @@
 
 
     
-<button id="chat-toggle-button" onclick="toggleChat()">💬 Chat Here</button>
+<button id="chat-toggle-button" style="background-color: #004272" onclick="toggleChat()">💬 Chat Here</button>
 
 <div id="chat-window" class="hidden">
     <div class="chat-header">
@@ -722,7 +728,7 @@
     </section> -->
 
         </main>
-          <script>
+         <script>
 // Unique session ID generate karna (har user ke liye)
 let sessionId = localStorage.getItem('chatbot_session_id');
 if (!sessionId) {
@@ -739,10 +745,15 @@ let userData = {
 
 function toggleChat() {
     const chatWindow = document.getElementById('chat-window');
+    const chatToggleButton = document.getElementById('chat-toggle-button');
+    
     chatWindow.classList.toggle('hidden');
     
-    // Chat open hone par history load karna ya form dikhana
+    // Chat Here button ko hide/show karna
     if (!chatWindow.classList.contains('hidden')) {
+        // Chat open hai - button hide karo
+        chatToggleButton.style.display = 'none';
+        
         // Zaroori Check: Agar user info (name ya email) nahi hai, to pehle wo collect karo
         if (!userData.name || !userData.email) {
             showUserInfoForm();
@@ -750,8 +761,26 @@ function toggleChat() {
             // Agar info saved hai, to seedha chat history load karo
             loadChatHistory();
         }
+    } else {
+        // Chat close hai - button show karo
+        chatToggleButton.style.display = 'flex';
     }
 }
+
+// Chat close button ke liye bhi handler add karein
+document.addEventListener('DOMContentLoaded', function() {
+    const closeChatButton = document.querySelector('.chat-header button');
+    
+    if (closeChatButton) {
+        closeChatButton.addEventListener('click', function() {
+            const chatWindow = document.getElementById('chat-window');
+            const chatToggleButton = document.getElementById('chat-toggle-button');
+            
+            chatWindow.classList.add('hidden');
+            chatToggleButton.style.display = 'flex'; // Button wapas show karo
+        });
+    }
+});
 
 // USER INFO FORM DIKHANA
 function showUserInfoForm() {

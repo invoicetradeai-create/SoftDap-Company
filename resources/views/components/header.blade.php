@@ -4,9 +4,9 @@
 <head>
   <meta charset="utf-8">
   <meta content="width=device-width, initial-scale=1.0" name="viewport">
-  <title>Index - Softdap Bootstrap Template</title>
-  <meta name="description" content="">
-  <meta name="keywords" content="">
+  <title>Softdap</title>
+<meta name="description" content="{{ $pageDescription ?? 'SoftDap - Leading software company in Karachi, Pakistan. We specialize in web development, mobile app development, custom software solutions, and IT consulting. Transform your business with innovative technology.' }}">
+  <meta name="keywords" content="SoftDap, SoftDap Karachi, SoftDap Pakistan, web development Karachi, software company Pakistan, mobile app development, website design Karachi, IT solutions Pakistan, custom software development, ecommerce development, Laravel development, React development, software house Karachi, tech company Pakistan">
   <meta name="csrf-token" content="{{ csrf_token() }}">
 
   <!-- Favicons -->
@@ -43,9 +43,8 @@
 
     <a href="{{ url('/') }}" class="logo d-flex align-items-center">
      
-       <img src="{{ asset('assets/img/company logo.png') }}" alt="Logo">
-      <h1 class="sitename"><span>Soft</span><span class="accent">Dap</span></h1>
-    </a>
+       <img src="{{ asset('assets/img/company logo.jpg') }}" alt="Logo">
+         </a>
 
     <nav id="navmenu" class="navmenu">
       <ul>
@@ -53,8 +52,9 @@
         <li><a href="{{ url('/about') }}" class="{{ request()->is('about') ? 'active' : '' }}">About</a></li>
         <li><a href="{{ url('/Services') }}" class="{{ request()->is('Services') ? 'active' : '' }}">Services</a></li>
         <!-- <li><a href="{{ url('/pricing') }}" class="{{ request()->is('pricing') ? 'active' : '' }}">Pricing</a></li> -->
+        <li><a href="{{ url('/blogs') }}" class="{{ request()->is('blogs') ? 'active' : '' }}">Blogs</a></li>
         <li><a href="{{ url('/contact') }}" class="{{ request()->is('contact') ? 'active' : '' }}">Contact</a></li>
-      </ul>
+              </ul>
 
       <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
     </nav>

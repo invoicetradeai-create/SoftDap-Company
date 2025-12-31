@@ -1,12 +1,11 @@
 <footer id="footer" class="footer dark-background">
     <div class="container">
      <h3 class="sitename">Softdap</h3>
-<p>Empowering startups and enterprises with robust, scalable software solutions. From concept to deployment, we turn your vision into reality.</p>    <div class="social-links d-flex justify-content-center">
-        <a href=""><i class="bi bi-twitter-x"></i></a>
-        <a href=""><i class="bi bi-facebook"></i></a>
-        <a href=""><i class="bi bi-instagram"></i></a>
-        <a href=""><i class="bi bi-skype"></i></a>
-        <a href=""><i class="bi bi-linkedin"></i></a>
+<p>SoftDAB (Software Developer Application Program) empowers startups and enterprises with robust, scalable software solutions. From concept to deployment, we turn your vision into reality.</p>    <div class="social-links d-flex justify-content-center">
+        <a href="https://x.com/softdap2025"><i class="bi bi-twitter-x"></i></a>
+        <a href="https://www.facebook.com/profile.php?id=61585879529047"><i class="bi bi-facebook"></i></a>
+        <a href="https://www.instagram.com/soft.dap2025/"><i class="bi bi-instagram"></i></a>
+        <a href="https://www.linkedin.com/in/soft-dap-794aa03a1/"><i class="bi bi-linkedin"></i></a>
       </div>
       <div class="container">
         <div class="copyright">

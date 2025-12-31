@@ -37,9 +37,7 @@
                     <span class="text-primary fw-bold text-uppercase d-block mb-2">Who We Are</span>
                     <h2 class="display-6 fw-bold mb-4 text-white">Driving Digital Transformation</h2>
                     <p class="lead text-white-50 mb-4">
-                        Softdap is more than just a software house; we are your strategic partner in digital innovation. 
-                        We specialize in building robust, scalable architectures that stand the test of time.
-                    </p>
+                        SoftDAB (Software Developer Application Program) is more than just a software house; we are your strategic partner in digital innovation. We specialize in building robust, scalable architectures that stand the test of time.     </p>
                     <p class="mb-4 text-white-50">
                         From startups to enterprises, we help businesses unlock their true potential through cutting-edge technology. 
                         our team of certified architects and engineers are dedicated to excellence, ensuring every line of code 
@@ -132,7 +130,7 @@
     <p class="mb-0 text-white-50 small text-uppercase">Support</p>
 </div>
 <div class="col-6 col-md-3 text-center border-end border-white-10">
-    <span data-purecounter-start="0" data-purecounter-end="5" data-purecounter-duration="1.5" data-purecounter-suffix="+" class="purecounter display-5 fw-bold text-primary">0</span>
+    <span data-purecounter-start="0" data-purecounter-end="6" data-purecounter-duration="1.5" data-purecounter-suffix="+" class="purecounter display-5 fw-bold text-primary">0</span>
     <p class="mb-0 text-white-50 small text-uppercase">Team Members</p>
 </div>
 <div class="col-6 col-md-3 text-center border-end border-white-10">
